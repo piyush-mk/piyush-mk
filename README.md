@@ -1,6 +1,6 @@
 # Piyush Mohapatra
 
-Software engineer at BlackRock, based in Delhi NCR, India. I build software people rely on, from finance systems to classrooms.
+Applied AI engineer at BlackRock. I build software people rely on, from finance systems to inference platforms. 
 
 **[piyushmoha.com](https://piyushmoha.com)** · [About](https://piyushmoha.com/about) · [LinkedIn](https://www.linkedin.com/in/mohapatra-piyush) · [Kaggle](https://www.kaggle.com/piyushmohapatra) · hello@piyushmoha.com
 
